@@ -1,0 +1,5 @@
+cargo run --release -- consistency `
+  --data "AUDUSD_M1_dummy_signals.csv" `
+  --signals "AUDUSD_M1_dummy_signals.csv" `
+  --config "AUDUSD_M1_dummy_config.json" `
+  --output "results/AUDUSD_dummy"

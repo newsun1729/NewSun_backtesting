@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["chrono","chrono_tz","csv","rand","rand_chacha","serde","statrs"]}

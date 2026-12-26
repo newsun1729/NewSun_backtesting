@@ -1,0 +1,15 @@
+{
+  "strategy_id": "D11_Bars",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4
+  },
+  "partition": {
+    "mode": "bars",
+    "bars_per_division": 500
+  },
+  "output": {
+    "output_directory": "results/D11_Bars"
+  }
+}

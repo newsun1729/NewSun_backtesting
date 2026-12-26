@@ -1,0 +1,11 @@
+{
+  "strategy_id": "D09_Structure",
+  "risk": {
+    "method": "structure",
+    "structure_lookback": 20,
+    "structure_reward_multiple": 2
+  },
+  "output": {
+    "output_directory": "results/D09_Structure"
+  }
+}

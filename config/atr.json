@@ -1,0 +1,12 @@
+{
+  "strategy_id": "D07_ATR",
+  "risk": {
+    "method": "atr",
+    "atr_period": 14,
+    "sl_atr": 1.5,
+    "tp_atr": 3
+  },
+  "output": {
+    "output_directory": "results/D07_ATR"
+  }
+}

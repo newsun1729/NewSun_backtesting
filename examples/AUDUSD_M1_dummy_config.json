@@ -1,0 +1,37 @@
+{
+  "strategy_id": "AUDUSD_Dummy",
+  "symbol": "AUDUSD",
+  "timeframe": "M1",
+  "pip_size": 0.0001,
+  "backtest_mode": "stop_target",
+  "execution": {
+    "entry": "next_open",
+    "intrabar_policy": "stop_first",
+    "position_policy": "long_short_reversal",
+    "exit_on_opposite_signal": false,
+    "end_of_data": "censor",
+    "win_definition": "net_positive"
+  },
+  "risk": {
+    "method": "custom",
+    "max_holding_bars": 10
+  },
+  "costs": {
+    "model": "zero"
+  },
+  "partition": {
+    "mode": "equal_divisions",
+    "n_divisions": 5,
+    "boundary_policy": "censor",
+    "timezone": "UTC"
+  },
+  "report": {
+    "ci_method": "analytic",
+    "additional_metrics": ["tp", "sl"],
+    "include_directional": false,
+    "include_division_statistics": false
+  },
+  "output": {
+    "output_directory": "results/AUDUSD_dummy"
+  }
+}

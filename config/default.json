@@ -1,0 +1,106 @@
+{
+  "strategy_id": "strategy_001",
+  "report": {
+    "ci_method": "analytic",
+    "additional_metrics": [],
+    "include_directional": false,
+    "include_division_statistics": false
+  },
+  "walk_forward": null,
+  "symbol": "UNKNOWN",
+  "timeframe": "auto",
+  "pip_size": 0.0001,
+  "price_unit_label": "pips",
+  "backtest_mode": "stop_target",
+  "allow_sort": false,
+  "reject_gaps": false,
+  "execution": {
+    "entry": "next_open",
+    "intrabar_policy": "stop_first",
+    "position_policy": "long_short_reversal",
+    "allow_pyramiding": false,
+    "exit_on_opposite_signal": false,
+    "end_of_data": "censor",
+    "win_definition": "net_positive"
+  },
+  "risk": {
+    "method": "atr",
+    "atr_period": 14,
+    "sl_atr": 1.5,
+    "tp_atr": 3.0,
+    "stop_loss_pips": 10.0,
+    "take_profit_pips": 20.0,
+    "sl_pct": 0.5,
+    "tp_pct": 1.0,
+    "structure_lookback": 20,
+    "structure_reward_multiple": 2.0,
+    "min_planned_rr": null,
+    "rr_after_costs": false,
+    "max_holding_bars": 100
+  },
+  "costs": {
+    "model": "fixed_round_trip",
+    "cost_pips": 0.0,
+    "entry_commission_pips": 0.0,
+    "exit_commission_pips": 0.0,
+    "spread_pips": 0.0,
+    "entry_slippage_pips": 0.0,
+    "exit_slippage_pips": 0.0
+  },
+  "partition": {
+    "mode": "equal_divisions",
+    "n_divisions": 5,
+    "days_per_division": 7,
+    "bars_per_division": 3000,
+    "day_type": "calendar_days",
+    "timezone": "UTC",
+    "partial_division": "keep",
+    "boundary_policy": "censor"
+  },
+  "statistics": {
+    "confidence": 0.95,
+    "win_rate_ci": "wilson",
+    "mean_ci": "student_t",
+    "bootstrap_enabled": false,
+    "bootstrap_repetitions": 5000,
+    "bootstrap_block_size_bars": 500,
+    "additional_block_sizes": [],
+    "min_bootstrap_blocks": 5,
+    "min_valid_replicate_ratio": 0.9,
+    "seed": 42,
+    "screening_ci": "analytic"
+  },
+  "consistency": {
+    "min_total_trades": 150,
+    "min_trades_per_division": 30,
+    "min_eligible_divisions": 3,
+    "min_eligible_division_ratio": 0.8,
+    "min_win_rate": 60.0,
+    "min_win_rate_ci_lower": 55.0,
+    "max_win_rate_ci_width": null,
+    "min_mean_net_pips": 0.0,
+    "min_net_pips_ci_lower": 0.0,
+    "min_profit_factor": 1.2,
+    "allow_no_losses": false,
+    "min_mean_realized_r": null,
+    "min_realized_r_ci_lower": null,
+    "max_win_rate_std": 7.5,
+    "worst_win_rate_floor": 50.0,
+    "max_recent_decline_pips": null,
+    "max_mae_mean_std": null,
+    "max_mfe_mean_std": null,
+    "required_pass_ratio": 0.8,
+    "overall_min_net_pips_ci_lower": 0.0,
+    "max_realized_pip_drawdown": null,
+    "require_consistency": true,
+    "scoring_enabled": false
+  },
+  "screening": {
+    "all_of": [],
+    "any_of": []
+  },
+  "portfolio": null,
+  "output": {
+    "output_directory": "results"
+  }
+}

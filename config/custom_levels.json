@@ -1,0 +1,13 @@
+{
+  "strategy_id": "D02_Custom",
+  "symbol": "AUDUSD",
+  "timeframe": "M1",
+  "backtest_mode": "stop_target",
+  "risk": {
+    "method": "custom",
+    "max_holding_bars": null
+  },
+  "output": {
+    "output_directory": "results/D02_Custom"
+  }
+}

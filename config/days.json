@@ -1,0 +1,18 @@
+{
+  "strategy_id": "D10_Days",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4
+  },
+  "partition": {
+    "mode": "days",
+    "days_per_division": 2,
+    "day_type": "calendar_days",
+    "timezone": "UTC",
+    "partial_division": "keep"
+  },
+  "output": {
+    "output_directory": "results/D10_Days"
+  }
+}

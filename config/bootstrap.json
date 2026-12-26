@@ -1,0 +1,59 @@
+{
+  "strategy_id": "D06_Stats",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4
+  },
+  "statistics": {
+    "bootstrap_enabled": true,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_block_size_bars": 50,
+    "additional_block_sizes": [
+      100,
+      200
+    ],
+    "min_bootstrap_blocks": 2,
+    "min_valid_replicate_ratio": 0.9,
+    "seed": 42
+  },
+  "report": {
+    "ci_method": "block_bootstrap",
+    "additional_metrics": [
+      "tp",
+      "sl",
+      "profit_factor",
+      "max_realized_pip_drawdown"
+    ],
+    "include_directional": true,
+    "include_division_statistics": false
+  },
+  "screening": {
+    "all_of": [
+      {
+        "metric": "closed_trades",
+        "op": "ge",
+        "value": 30
+      }
+    ],
+    "any_of": [
+      [
+        {
+          "metric": "profit_factor",
+          "op": "ge",
+          "value": 1.2
+        }
+      ],
+      [
+        {
+          "metric": "mean_net_pips",
+          "op": "gt",
+          "value": 0
+        }
+      ]
+    ]
+  },
+  "output": {
+    "output_directory": "results/D06_Stats"
+  }
+}

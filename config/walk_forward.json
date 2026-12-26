@@ -1,0 +1,19 @@
+{
+  "strategy_id": "D05_WalkForward",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4
+  },
+  "walk_forward": {
+    "mode": "rolling",
+    "training_bars": 1000,
+    "validation_bars": 250,
+    "test_bars": 500,
+    "step_bars": 500,
+    "purge_bars": 100
+  },
+  "output": {
+    "output_directory": "results/D05_WalkForward"
+  }
+}

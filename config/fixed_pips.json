@@ -1,0 +1,23 @@
+{
+  "strategy_id": "D01_Fixed",
+  "symbol": "AUDUSD",
+  "timeframe": "M1",
+  "pip_size": 0.0001,
+  "backtest_mode": "stop_target",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4,
+    "max_holding_bars": 10
+  },
+  "costs": {
+    "model": "zero"
+  },
+  "partition": {
+    "mode": "equal_divisions",
+    "n_divisions": 5
+  },
+  "output": {
+    "output_directory": "results/D01_Fixed"
+  }
+}

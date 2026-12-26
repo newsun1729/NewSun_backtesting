@@ -1,0 +1,11 @@
+{
+  "strategy_id": "D08_Percent",
+  "risk": {
+    "method": "percentage",
+    "sl_pct": 0.1,
+    "tp_pct": 0.2
+  },
+  "output": {
+    "output_directory": "results/D08_Percent"
+  }
+}

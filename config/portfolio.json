@@ -1,0 +1,27 @@
+{
+  "strategy_id": "D04_Portfolio",
+  "risk": {
+    "method": "fixed",
+    "stop_loss_pips": 2,
+    "take_profit_pips": 4
+  },
+  "portfolio": {
+    "initial_capital": 10000,
+    "position_size_lots": 0.1,
+    "contract_size": 100000,
+    "quote_to_account": 1,
+    "leverage": 30,
+    "max_simultaneous_positions": 1,
+    "record_equity_curve": false
+  },
+  "report": {
+    "additional_metrics": [
+      "portfolio_closed_trade_balance",
+      "portfolio_max_marked_drawdown_pct",
+      "portfolio_status"
+    ]
+  },
+  "output": {
+    "output_directory": "results/D04_Portfolio"
+  }
+}

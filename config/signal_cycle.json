@@ -1,0 +1,18 @@
+{
+  "strategy_id": "D03_Cycle",
+  "symbol": "AUDUSD",
+  "timeframe": "M1",
+  "backtest_mode": "signal_cycle",
+  "execution": {
+    "position_policy": "long_short_reversal",
+    "win_definition": "net_positive"
+  },
+  "risk": {
+    "method": "none",
+    "min_planned_rr": null,
+    "max_holding_bars": null
+  },
+  "output": {
+    "output_directory": "results/D03_Cycle"
+  }
+}
